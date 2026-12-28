@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "shieldcombo",
+  "version": "1.0.0",
+  "name": "Shield Combo",
+  "environment": "client",
+  "entrypoints": { "client": ["uz.shieldcombo.ShieldCombo"] },
+  "depends": { "fabricloader": ">=0.16.5", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}
